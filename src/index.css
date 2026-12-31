@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+:root {
+  --bg-base: #0e0f11;
+  --bg-surface: #14161a;
+  --bg-raised: #1a1d22;
+  --bg-overlay: #20242a;
+  --border-subtle: #272b31;
+  --border-strong: #373d46;
+  --text-primary: #f4f6f8;
+  --text-secondary: #a1a9b5;
+  --text-muted: #6c7480;
+  --accent-primary: #22c55e;
+  --accent-secondary: #38bdf8;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  font-family: "Be Vietnam Pro", "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.section-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.flat-input {
+  background-color: var(--bg-base);
+  border: 1px solid var(--border-strong);
+  border-radius: 3px;
+  color: var(--text-primary);
+  outline: none;
+}
+
+.flat-input:focus {
+  border-color: var(--accent-primary);
+}
+
+.flat-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  background: var(--border-strong);
+  border-radius: 2px;
+  outline: none;
+  cursor: pointer;
+}
+
+.flat-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 13px;
+  height: 13px;
+  border-radius: 2px;
+  background: var(--accent-primary);
+  border: 1px solid #0e0f11;
+  cursor: pointer;
+}
+
+.drag-region {
+  -webkit-app-region: drag;
+}
+
+.no-drag {
+  -webkit-app-region: no-drag;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-base);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4b5563;
+}
